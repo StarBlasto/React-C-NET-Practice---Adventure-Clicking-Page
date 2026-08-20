@@ -1,0 +1,6 @@
+node_modules/
+dist/
+build/
+[Bi]in/
+[Oo]bj/
+appsettings.Development.json
